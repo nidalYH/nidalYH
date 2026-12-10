@@ -1,69 +1,136 @@
-<div align="center">
+<h1 align="center">Nidal Yehia Parejo</h1>
 
-<img src="assets/header-shadow3.svg" width="100%" alt="Nidal Yehia">
+<p align="center">
+  <b>Technology sales &nbsp;·&nbsp; independent iOS developer</b><br>
+  I sell technology for a living and build it on my own time.
+</p>
 
+<p align="center">
+  <sub>Valladolid, Spain &nbsp;·&nbsp; B2B &amp; B2C sales at Hisense / MediaMarkt &nbsp;·&nbsp; independent iOS developer since 2024</sub>
+</p>
 
-**Arch-nemesis:** procrastination 😤 (currently winning) &nbsp;·&nbsp; **1 app live, 6 cooking, 0 finished on time** 🍳<br><sub>bugs are just features with commitment issues</sub>
+<p align="center">
+  <a href="https://nidalyehia.com"><b>Website</b></a> &nbsp;·&nbsp;
+  <a href="https://apps.apple.com/es/developer/nidal-jesus-yehia-parejo/id6800902114"><b>App Store</b></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/nidal-yh-a677b3264"><b>LinkedIn</b></a> &nbsp;·&nbsp;
+  <a href="mailto:nidalyehia08@gmail.com"><b>Email</b></a>
+</p>
 
-<a href="https://nidalyehia.com"><img src="assets/button-m.svg" width="260" alt="Visit nidalyehia.com"></a>
+---
 
-## Apps <sub>(some of them even work)</sub>
+I work in consumer electronics sales, advising private customers and acting as the commercial
+link between business buyers and the store. Outside work I design, build and publish mobile
+apps on my own: React Native and Expo on the front, Supabase on the back, AI-assisted
+workflows throughout, and each one taken all the way to a live App Store listing.
 
-<table>
-<tr><td width="50%" align="center" valign="top"><a href="https://apps.apple.com/app/id6833664311"><img src="assets/card-slideflow-m.png" width="380" alt="SlideFlow"></a><br><b><a href="https://apps.apple.com/app/id6833664311">SlideFlow</a></b><br>Instagram carousels that swipe nice. Templates in, editable layers out. Ta' fácil.<br><br></td><td width="50%" align="center" valign="top"><img src="assets/card-qrbusinesskit-m.png" width="380" alt="QR Business Kit"><br><b>QR Business Kit</b><br>QR codes for links, Wi-Fi, contacts and menus. Works offline. Sin internet, sin drama.<br><br></td></tr>
-<tr><td width="50%" align="center" valign="top"><img src="assets/card-quotemaker-m.png" width="380" alt="QuoteMaker"><br><b>QuoteMaker</b><br>A proper PDF quote from your phone in under two minutes. Tu cliente: «wow».<br><br></td><td width="50%" align="center" valign="top"><img src="assets/card-warrantybox-m.png" width="380" alt="WarrantyBox"><br><b>WarrantyBox</b><br>Receipts and warranty dates in one box. Snap, forget, find later. Cero papelitos.<br><br></td></tr>
-<tr><td width="50%" align="center" valign="top"><img src="assets/card-cleanscan-m.png" width="380" alt="CleanScan"><br><b>CleanScan</b><br>Scans paper, names it, searches the words inside. Adiós, scan_final_FINAL2.pdf.<br><br></td><td width="50%" align="center" valign="top"><img src="assets/card-slotguard-m.png" width="380" alt="SlotGuard"><br><b>SlotGuard</b><br>Appointment book for the self-employed: your day and your free slots. Nadie cae sin avisar.<br><br></td></tr>
-<tr><td width="50%" align="center" valign="top"><img src="assets/card-sellerkit-m.png" width="380" alt="SellerKit"><br><b>SellerKit</b><br>What you really keep from a sale after fees, shipping and costs. La verdad duele.<br><br></td><td width="50%" align="center" valign="top"><img src="assets/card-numevia-m.png" width="380" alt="Numevia"><br><b>Numevia</b><br>How much you can spend today, not just your balance. Dime cuánto, no cuánto hay.<br><br></td></tr>
-<tr><td width="50%" align="center" valign="top"><img src="assets/card-psyflow-m.png" width="380" alt="PsyFlow"><br><b>PsyFlow</b><br>Mood tracking plus a supportive AI chat. Not therapy, just a mood log with good vibes.<br><br></td><td width="50%" align="center" valign="top"><img src="assets/card-fadespec-m.png" width="380" alt="FadeSpec"><br><b>FadeSpec</b><br>Your haircut on the record: photo, price, barber, next-cut date. Evidence for the barber.<br><br></td></tr>
-<tr><td width="50%" align="center" valign="top"><img src="assets/card-cerca-m.png" width="380" alt="Cerca"><br><b>Cerca</b><br>Share your location without being tracked all day. Sharing ends on its own. Sin stalkeo.<br><br></td><td width="50%" align="center" valign="top"><img src="assets/card-aniflow-m.png" width="380" alt="AniFlow"><br><b>AniFlow</b><br>A diary for the anime you watch: ratings, lists, stats. Un episodio más (mentira).<br><br></td></tr>
-</table>
+That combination is the point. I can run the technical conversation with a developer and the
+commercial one with a buyer, and I know what it costs to actually ship a product instead of
+just demoing one.
 
-## Side quests <sub>(not abandoned, just resting their eyes)</sub>
+**Looking for:** Account Executive / technical sales roles in AI, SaaS and developer-facing products.
 
-<table>
-<tr><td width="50%" align="center" valign="top"><img src="assets/card-accessmandate-m.png" width="380" alt="AccessMandate"><br><b>AccessMandate</b><br>EU accessibility law, country by country, with official sources. Fun? No. Útil? Sí.<br><br></td><td width="50%" align="center" valign="top"><img src="assets/card-kitwisestudio-m.png" width="380" alt="KitwiseStudio"><br><b>KitwiseStudio</b><br>Spreadsheet templates and printables, like a tracker for freelancers. Excel, pero con cariño.<br><br></td></tr>
-</table>
-
-## Bots & experiments <sub>(not financial advice, barely advice)</sub>
-
-<table>
-<tr><td width="50%" align="center" valign="top"><img src="assets/card-botcrypto-m.png" width="380" alt="BotCrypto"><br><b>BotCrypto</b><br>Solana memecoin trading bot. Fake money only. Cero drama.<br><br></td><td width="50%" align="center" valign="top"><img src="assets/card-pricehunter-m.png" width="380" alt="PRICE-HUNTER"><br><b>PRICE-HUNTER</b><br>Hunts price mistakes and big bargains in online shops. Ojo de águila.<br><br></td></tr>
-<tr><td width="50%" align="center" valign="top"><a href="https://github.com/nidalYH/Smart-Money-Social-Sentiment"><img src="assets/card-smartmoney-m.png" width="380" alt="Smart-Money-Social-Sentiment"></a><br><b><a href="https://github.com/nidalYH/Smart-Money-Social-Sentiment">Smart-Money-Social-Sentiment</a></b><br>Big-wallet crypto moves vs. social media mood. Las ballenas se mueven, el timeline opina.<br><br></td><td width="50%"></td></tr>
-</table>
-
-## Experience <sub>(the kind nobody pays you for)</sub>
-
-<div align="left">
-
-**Financial Markets — self-taught, self-funded, self-humbled** · *2019 – present*<br>
-<sub>Independent. No bank, no fund, no boss. Just me, a lot of charts and a few lessons that cost money.</sub>
-
-- **Crypto markets** — cycles, narratives, early plays and altcoins. Bought the top so you don't have to.
-- **Stock markets** — fundamental analysis and company valuation. Yes, I read the 10-K. No, it didn't help.
-- **Forex & macro** — currencies, macro indicators and how markets move each other. Knows what the Fed will do. The Fed doesn't.
-- **Technical analysis** — price action, trends, market structure, indicators. Lines on charts, but with conviction.
-- **Risk management** — exposure, position sizing, stop losses. Learned the expensive way, now it's a personality trait.
-- **Market psychology** — sentiment and investor behavior. Mostly studied on myself.
-
-<sub>Not financial advice. Barely advice.</sub>
-
-</div>
-
-## Lore <sub>(no context provided)</sub>
+## On the App Store
 
 <table>
 <tr>
-<td width="50%" align="center"><img src="assets/lore-mcshadow.jpg" width="320" alt="Shadow at McDonald's"><br><sub>me after "one more feature"</sub></td>
-<td width="50%" align="center"><img src="assets/lore-sonicbob.jpg" width="320" alt="Sonic and SpongeBob"><br><sub>frontend & backend, finally talking</sub></td>
+<td width="25%" align="center" valign="top">
+  <a href="https://apps.apple.com/es/app/numevia-control-de-gastos/id6806773190"><img src="assets/numevia-1.jpg" width="200" alt="Numevia"></a><br>
+  <b><a href="https://apps.apple.com/es/app/numevia-control-de-gastos/id6806773190">Numevia</a></b><br>
+  <sub>Shows what you can really spend today, once bills and commitments are taken out — not just your balance.</sub>
+</td>
+<td width="25%" align="center" valign="top">
+  <a href="https://apps.apple.com/es/app/slideflow-crear-carruseles/id6833664311"><img src="assets/slideflow-1.jpg" width="200" alt="SlideFlow"></a><br>
+  <b><a href="https://apps.apple.com/es/app/slideflow-crear-carruseles/id6833664311">SlideFlow</a></b><br>
+  <sub>Instagram carousels from editable templates: layers in, finished slides out.</sub>
+</td>
+<td width="25%" align="center" valign="top">
+  <a href="https://apps.apple.com/es/app/quotemaker-presupuestos-pdf/id6835607369"><img src="assets/quotemaker-1.jpg" width="200" alt="QuoteMaker"></a><br>
+  <b><a href="https://apps.apple.com/es/app/quotemaker-presupuestos-pdf/id6835607369">QuoteMaker</a></b><br>
+  <sub>A proper PDF quote, built on your phone in under two minutes.</sub>
+</td>
+<td width="25%" align="center" valign="top">
+  <a href="https://apps.apple.com/es/app/cleanscan-escanear-documentos/id6835615134"><img src="assets/cleanscan-1.jpg" width="200" alt="CleanScan"></a><br>
+  <b><a href="https://apps.apple.com/es/app/cleanscan-escanear-documentos/id6835615134">CleanScan</a></b><br>
+  <sub>Scans paper, names it and searches the words inside the document.</sub>
+</td>
 </tr>
 <tr>
-<td width="50%" align="center"><img src="assets/lore-jackshadow.jpg" width="320" alt="Shadow pouring a drink"><br><sub>App Review: rejected (again)</sub></td>
-<td width="50%" align="center"><img src="assets/lore-pixelsonic.jpg" width="320" alt="Pixel Sonic"><br><sub>staring at the build queue</sub></td>
+<td width="25%" align="center" valign="top">
+  <a href="https://apps.apple.com/es/app/warrantybox-garant%C3%ADas/id6835610585"><img src="assets/warrantybox-1.jpg" width="200" alt="WarrantyBox"></a><br>
+  <b><a href="https://apps.apple.com/es/app/warrantybox-garant%C3%ADas/id6835610585">WarrantyBox</a></b><br>
+  <sub>Receipts and warranty dates in one place, so the paperwork is there when you need it.</sub>
+</td>
+<td width="25%" align="center" valign="top">
+  <a href="https://apps.apple.com/es/app/slotguard-agenda-de-clientes/id6835618092"><img src="assets/slotguard-1.jpg" width="200" alt="SlotGuard"></a><br>
+  <b><a href="https://apps.apple.com/es/app/slotguard-agenda-de-clientes/id6835618092">SlotGuard</a></b><br>
+  <sub>Appointment book for the self-employed: the day's schedule and the slots still free.</sub>
+</td>
+<td width="25%" align="center" valign="top">
+  <a href="https://apps.apple.com/es/app/qr-business-kit-generador-qr/id6835598552"><img src="assets/qrbusinesskit-1.jpg" width="200" alt="QR Business Kit"></a><br>
+  <b><a href="https://apps.apple.com/es/app/qr-business-kit-generador-qr/id6835598552">QR Business Kit</a></b><br>
+  <sub>QR codes for links, Wi-Fi, contacts and menus. Works fully offline.</sub>
+</td>
+<td width="25%" align="center" valign="top">
+  <a href="https://apps.apple.com/es/app/stylespec/id6800902112"><img src="assets/stylespec-1.jpg" width="200" alt="StyleSpec"></a><br>
+  <b><a href="https://apps.apple.com/es/app/stylespec/id6800902112">StyleSpec</a></b><br>
+  <sub>Reads your face shape and tells you which cuts suit you, which to avoid, and keeps the history.</sub>
+</td>
 </tr>
 </table>
 
-<img src="assets/footer-m.svg" width="100%" alt="">
+## In development
 
-<sub>if you scrolled this far, go touch grass 🗿</sub>
+<table>
+<tr>
+<td width="25%" align="center" valign="top">
+  <img src="assets/cerca-1.jpg" width="200" alt="Cerca"><br>
+  <b>Cerca</b><br>
+  <sub>Location sharing that expires on its own — no history, no silent watching.</sub>
+</td>
+<td width="25%" align="center" valign="top">
+  <img src="assets/psyflow-1.jpg" width="200" alt="PsyFlow"><br>
+  <b>PsyFlow</b><br>
+  <sub>Mood tracking with a supportive AI chat on top. A log, not therapy.</sub>
+</td>
+<td width="25%" align="center" valign="top">
+  <img src="assets/sellerkit-1.jpg" width="200" alt="SellerKit"><br>
+  <b>SellerKit</b><br>
+  <sub>What you actually keep from a sale once fees, shipping and costs are counted.</sub>
+</td>
+<td width="25%" align="center" valign="top">
+  <img src="assets/aniflow-1.jpg" width="200" alt="AniFlow"><br>
+  <b>AniFlow</b><br>
+  <sub>A diary for the anime you watch: ratings, lists and stats.</sub>
+</td>
+</tr>
+</table>
 
-</div>
+## Tools &amp; experiments
+
+| Project | What it does |
+| --- | --- |
+| **[Smart-Money-Social-Sentiment](https://github.com/nidalYH/Smart-Money-Social-Sentiment)** | Cross-references large crypto wallet movements with social media sentiment. |
+| **BotCrypto** | Autonomous Solana memecoin bot. Simulated execution only, no real funds. |
+| **PRICE-HUNTER** | Detects pricing errors and unusual bargains across online retailers. |
+| **AccessMandate** | EU accessibility law (EAA) by country: obligations, deadlines, penalties, official sources. |
+| **KitwiseStudio** | Spreadsheet templates and printables for freelancers. |
+
+## Tech I work with
+
+**Mobile &amp; frontend** — React Native · Expo · React · TypeScript / JavaScript
+**Backend &amp; data** — Supabase (PostgreSQL) · REST APIs · authentication · RevenueCat
+**Infrastructure** — Cloudflare Workers · Git · App Store release and review process
+**AI** — AI model &amp; API integration · AI-assisted and agentic development workflows
+**Fundamentals** — Java · object-oriented programming · relational databases · data modelling · application architecture
+
+## Financial markets
+
+Independent, self-funded interest in markets since 2019: equities, crypto and forex, with a
+practical focus on risk management, position sizing and market psychology. It is also where
+Numevia came from — the gap between what your balance says and what you can actually spend.
+
+<sub>Not financial advice.</sub>
+
+---
+
+<p align="center"><sub>Open to Account Executive and technical sales roles · <a href="https://nidalyehia.com">nidalyehia.com</a></sub></p>
