@@ -12,7 +12,7 @@
 <p align="center">
   <a href="https://nidalyehia.com"><b>Website</b></a> &nbsp;·&nbsp;
   <a href="https://apps.apple.com/es/developer/nidal-jesus-yehia-parejo/id6800902114"><b>App Store</b></a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/nidal-yh-a677b3264"><b>LinkedIn</b></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/nidalyehia"><b>LinkedIn</b></a> &nbsp;·&nbsp;
   <a href="mailto:nidalyehia08@gmail.com"><b>Email</b></a>
 </p>
 
