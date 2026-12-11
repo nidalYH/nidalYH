@@ -10,7 +10,6 @@
 </p>
 
 <p align="center">
-  <a href="https://nidalyehia.com"><b>Website</b></a> &nbsp;·&nbsp;
   <a href="https://apps.apple.com/es/developer/nidal-jesus-yehia-parejo/id6800902114"><b>App Store</b></a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/nidalyehia"><b>LinkedIn</b></a> &nbsp;·&nbsp;
   <a href="mailto:nidalyehia08@gmail.com"><b>Email</b></a>
@@ -136,4 +135,4 @@ Numevia came from — the gap between what your balance says and what you can ac
 
 ---
 
-<p align="center"><sub>Open to Account Executive and SDR roles · <a href="https://nidalyehia.com">nidalyehia.com</a></sub></p>
+<p align="center"><sub>Open to Account Executive and SDR roles · <a href="mailto:nidalyehia08@gmail.com">nidalyehia08@gmail.com</a></sub></p>
