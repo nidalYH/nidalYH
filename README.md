@@ -1,12 +1,12 @@
 <h1 align="center">Nidal Yehia Parejo</h1>
 
 <p align="center">
-  <b>Technology sales &nbsp;·&nbsp; independent iOS developer</b><br>
-  I sell technology for a living and build it on my own time.
+  <b>Technology sales &nbsp;·&nbsp; I use AI to build and ship my own apps</b><br>
+  I sell technology for a living, and I use AI to make things with it on my own time.
 </p>
 
 <p align="center">
-  <sub>Valladolid, Spain &nbsp;·&nbsp; B2B &amp; B2C sales at Hisense / MediaMarkt &nbsp;·&nbsp; independent iOS developer since 2024</sub>
+  <sub>Valladolid, Spain &nbsp;·&nbsp; B2B &amp; B2C sales at Hisense / MediaMarkt &nbsp;·&nbsp; shipping apps with AI since 2024</sub>
 </p>
 
 <p align="center">
@@ -19,15 +19,19 @@
 ---
 
 I work in consumer electronics sales, advising private customers and acting as the commercial
-link between business buyers and the store. Outside work I design, build and publish mobile
-apps on my own: React Native and Expo on the front, Supabase on the back, AI-assisted
-workflows throughout, and each one taken all the way to a live App Store listing.
+link between business buyers and the store. Outside work I use AI tools to build and publish
+my own apps on the App Store.
 
-That combination is the point. I can run the technical conversation with a developer and the
-commercial one with a buyer, and I know what it costs to actually ship a product instead of
-just demoing one.
+To be clear about what that means: I'm on the product side, not the engineering side. I decide
+what an app should do and who it's for, design the screens and the data behind them, drive
+AI-assisted development to build it, and handle the whole release — subscriptions, store
+listing, screenshots and Apple review. The stack underneath is React Native, Expo and Supabase.
 
-**Looking for:** Account Executive / technical sales roles in AI, SaaS and developer-facing products.
+That's the part I'd bring to a sales team. I've been working with these tools daily since 2024,
+so I know where generative AI genuinely delivers and where it quietly doesn't — not from
+reading about it, but from shipping products with it.
+
+**Looking for:** Account Executive / SDR roles in AI, SaaS and digital products.
 
 ## On the App Store
 
@@ -115,13 +119,12 @@ just demoing one.
 | **AccessMandate** | EU accessibility law (EAA) by country: obligations, deadlines, penalties, official sources. |
 | **KitwiseStudio** | Spreadsheet templates and printables for freelancers. |
 
-## Tech I work with
+## What I actually work with
 
-**Mobile &amp; frontend** — React Native · Expo · React · TypeScript / JavaScript
-**Backend &amp; data** — Supabase (PostgreSQL) · REST APIs · authentication · RevenueCat
-**Infrastructure** — Cloudflare Workers · Git · App Store release and review process
-**AI** — AI model &amp; API integration · AI-assisted and agentic development workflows
-**Fundamentals** — Java · object-oriented programming · relational databases · data modelling · application architecture
+**How I build** — AI-assisted and agentic development workflows · prompt design · knowing when the model is wrong
+**What it runs on** — React Native · Expo · Supabase · RevenueCat · Cloudflare Workers
+**Shipping** — subscriptions and pricing · App Store listing and review · screenshots and ASO
+**Product** — deciding what to build · screen and flow design · data modelling · talking to users
 
 ## Financial markets
 
@@ -133,4 +136,4 @@ Numevia came from — the gap between what your balance says and what you can ac
 
 ---
 
-<p align="center"><sub>Open to Account Executive and technical sales roles · <a href="https://nidalyehia.com">nidalyehia.com</a></sub></p>
+<p align="center"><sub>Open to Account Executive and SDR roles · <a href="https://nidalyehia.com">nidalyehia.com</a></sub></p>
